@@ -1,0 +1,118 @@
+# ============================================================================
+# DEEP LEARNING PRACTICAL 6 — OPENING THE TRANSFORMER
+# Project: Attention, Encoder, Decoder & Inference
+# Student: Het Patel | Roll No.: 2628010 | Program: M.Sc. IT
+# ============================================================================
+#
+# PURPOSE
+# This file lists the Python packages required to run the Jupyter Notebook
+# DEEP_LEARNING_PROJECT_6.ipynb. The practical explores Transformer fundamentals,
+# scaled dot-product attention, multi-head attention, positional encoding,
+# encoder and decoder architectures, masked self-attention, cross-attention,
+# pretrained model inference, sentiment evaluation, sequence truncation,
+# inference-cost benchmarking, text generation, and a mini text toolkit.
+#
+# INSTALLATION
+# 1. Recommended: create and activate a virtual environment.
+#
+#    Windows:
+#      python -m venv .venv
+#      .venv\\Scripts\\activate
+#
+#    macOS / Linux:
+#      python3 -m venv .venv
+#      source .venv/bin/activate
+#
+# 2. Upgrade pip:
+#      python -m pip install --upgrade pip
+#
+# 3. Install the packages in this file:
+#      python -m pip install -r requirements.txt
+#
+# 4. Start Jupyter:
+#      jupyter notebook
+#    or:
+#      jupyter lab
+#
+# 5. Open DEEP_LEARNING_PROJECT_6.ipynb and use Kernel > Restart Kernel and
+#    Run All Cells to verify that the notebook executes from beginning to end.
+#
+# IMPORTANT NOTES
+# - Python 3.10–3.12 is recommended for broad compatibility with the listed
+#   scientific and deep-learning packages. Confirm package compatibility if
+#   using a newer Python release.
+# - PyTorch installation may vary depending on the operating system and whether
+#   CPU, NVIDIA CUDA, or Apple Silicon/MPS acceleration is desired. If the
+#   standard install does not provide the preferred accelerator, use the
+#   official PyTorch installation selector to choose the correct command.
+# - The notebook uses pretrained Hugging Face models and the IMDB dataset.
+#   Internet access is required on the first run to download model weights,
+#   tokenizer files, and dataset content. These files may be cached locally
+#   for later runs.
+# - Model downloads and evaluation may require significant disk space, RAM,
+#   and execution time. CPU execution is supported but can be slower.
+# - The requirements below are package names rather than strict version pins.
+#   This improves installation flexibility but means package versions may
+#   differ from the original development environment.
+#
+# ============================================================================
+
+
+# ----------------------------------------------------------------------------
+# 1. CORE NUMERICAL COMPUTING
+# ----------------------------------------------------------------------------
+numpy
+pandas
+
+# ----------------------------------------------------------------------------
+# 2. DEEP LEARNING FRAMEWORK
+# ----------------------------------------------------------------------------
+torch
+
+# ----------------------------------------------------------------------------
+# 3. HUGGING FACE TRANSFORMER MODELS AND TOKENIZERS
+# ----------------------------------------------------------------------------
+transformers
+huggingface_hub
+tokenizers
+safetensors
+
+# ----------------------------------------------------------------------------
+# 4. DATASET LOADING AND MANAGEMENT
+# ----------------------------------------------------------------------------
+datasets
+pyarrow
+
+# ----------------------------------------------------------------------------
+# 5. MACHINE LEARNING EVALUATION METRICS
+# ----------------------------------------------------------------------------
+scikit-learn
+
+# ----------------------------------------------------------------------------
+# 6. DATA VISUALIZATION
+# ----------------------------------------------------------------------------
+matplotlib
+seaborn
+
+# ----------------------------------------------------------------------------
+# 7. PROGRESS BARS AND NOTEBOOK DISPLAY SUPPORT
+# ----------------------------------------------------------------------------
+tqdm
+ipython
+jupyter
+notebook
+nbformat
+
+# ----------------------------------------------------------------------------
+# OPTIONAL / USEFUL SUPPORT PACKAGES
+# ----------------------------------------------------------------------------
+# These are helpful for notebook display, dataset downloads, or environment
+# diagnostics. The notebook may rely on modules already included with Python.
+#
+# requests
+# pillow
+# psutil
+
+# ============================================================================
+# END OF REQUIREMENTS
+# ============================================================================
