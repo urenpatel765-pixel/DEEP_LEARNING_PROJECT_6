@@ -26,17 +26,17 @@ Topic	Transformer Architecture & NLP
 - Examine factual accuracy and hallucination in generated text.
 - Develop a mini NLP text toolkit combining multiple text-processing tasks.
 📚 Practical Tasks
-🔹 Task 1: Transformer Fundamentals
+Task 1: Transformer Fundamentals
 Study the fundamental concepts of Transformer architecture and understand how attention mechanisms process sequential data.
-🔹 Task 2: Scaled Dot-Product Attention
+Task 2: Scaled Dot-Product Attention
 Explore the mathematical foundation of attention and understand how Query, Key, and Value vectors are used to calculate attention scores.
-🔹 Task 3: Multi-Head Attention & Positional Encoding
+Task 3: Multi-Head Attention & Positional Encoding
 Understand how multiple attention heads capture different relationships within text and how positional encoding provides word-order information.
-🔹 Task 4: Transformer Encoder & Masked Self-Attention
+Task 4: Transformer Encoder & Masked Self-Attention
 Study the encoder architecture and explore how masked attention prevents models from accessing future tokens during autoregressive processing.
-🔹 Task 5: Transformer Decoder & Cross-Attention
+Task 5: Transformer Decoder & Cross-Attention
 Understand the decoder structure and how cross-attention connects decoder representations with encoder outputs.
-🔹 Task 6: Mini NLP Application & Model Evaluation
+Task 6: Mini NLP Application & Model Evaluation
 Develop and evaluate a practical NLP application using pretrained Transformer models.
 
 This task includes:
@@ -51,16 +51,16 @@ This task includes:
 - Handling empty and long text inputs
 🛠️ Technologies & Libraries
 Technology	Purpose
-🐍 Python	Programming language
-🔥 PyTorch	Deep learning framework
-🤗 Hugging Face Transformers	Pretrained Transformer models
-🤗 Hugging Face Datasets	Dataset loading and management
-🔢 NumPy	Numerical computation
-🐼 Pandas	Data handling and analysis
-📊 Matplotlib	Data visualization
-🎨 Seaborn	Statistical visualization
-📈 Scikit-learn	Evaluation metrics
-📓 Jupyter Notebook	Interactive development environment
+Python	Programming language
+PyTorch	Deep learning framework
+Hugging Face Transformers	Pretrained Transformer models
+Hugging Face Datasets	Dataset loading and management
+NumPy	Numerical computation
+Pandas	Data handling and analysis
+Matplotlib	Data visualization
+Seaborn	Statistical visualization
+Scikit-learn	Evaluation metrics
+Jupyter Notebook	Interactive development environment
 🤖 Pretrained Models Used
 Model	Application
 distilbert/distilbert-base-uncased-finetuned-sst-2-english	Sentiment Classification
@@ -99,25 +99,35 @@ The evaluation focused on:
 - Unsupported claims and hallucinations
 The experiment demonstrated that pretrained language models can generate fluent text while still producing incorrect or misleading factual information.
 🚀 Installation & Setup
-1️⃣ Clone the Repository
+1. Clone the Repository
 git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
 cd YOUR-REPOSITORY
-Replace YOUR-USERNAME and YOUR-REPOSITORY with your GitHub username and repository name.
 
-2️⃣ Create a Virtual Environment
+
+Replace YOUR-USERNAME and YOUR-REPOSITORY with your GitHub username and repository name.
+2. Create a Virtual Environment
 Windows
 python -m venv .venv
 .venv\Scripts\activate
+
+
 macOS / Linux
 python3 -m venv .venv
 source .venv/bin/activate
-3️⃣ Install Dependencies
+
+
+3. Install Dependencies
 python -m pip install --upgrade pip
 pip install -r requirements.txt
-4️⃣ Launch Jupyter Notebook
+
+
+4. Launch Jupyter Notebook
 jupyter notebook
-5️⃣ Run the Project
+
+
+5. Run the Project
 Open:
+
 DEEP_LEARNING_PROJECT_6.ipynb
 
 Run the notebook cells sequentially from beginning to end.
@@ -139,6 +149,7 @@ Deep-Learning-Project-6/
 │
 └── .gitignore
     └── Files and folders excluded from version control
+
 
 💻 System Requirements
 - Python 3.10–3.12 recommended for broad package compatibility
@@ -178,4 +189,5 @@ Overall, the project strengthened the understanding of deep learning concepts, p
 - 📘 Detailed Report: DEEP_LEARNING_PROJECT_6_Professional_Report.pdf
 - 📦 Dependencies: requirements.txt
 ✨ Deep Learning Practical 6 | Transformer Architecture & NLP ✨
+
 Developed by Patel Uren Bhupendrabhai
